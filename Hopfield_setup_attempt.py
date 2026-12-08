@@ -5,18 +5,18 @@ import decision_model as model
 
 
 # # TWO TARGET CASE FROM PAPER
-# target_locs = np.array([[4.33,2.5],[4.33,-2.5]]) # (x,y) coordinates
+target_locs = np.array([[4.33,2.5],[4.33,-2.5]]) # (x,y) coordinates
 
 # THREE TARGET FLY CASE FROM PAPER
-target_locs = np.array([[5.0000,  0.0000],
-[3.8302,  3.2139],
-# [0.8682,  4.9240],
-# [-2.5000, 4.3301],
-# [-4.6985, 1.7101],
-# [-4.6985, -1.7101],
-# [-2.5000, -4.3301],
-# [0.8682,  -4.9240],
-[3.8302,  -3.2139]])
+# target_locs = np.array([[5.0000,  0.0000],
+# [3.8302,  3.2139],
+# # [0.8682,  4.9240],
+# # [-2.5000, 4.3301],
+# # [-4.6985, 1.7101],
+# # [-4.6985, -1.7101],
+# # [-2.5000, -4.3301],
+# # [0.8682,  -4.9240],
+# [3.8302,  -3.2139]])
 
 target_x = [loc[0] for loc in target_locs]
 target_y = [loc[1] for loc in target_locs]
